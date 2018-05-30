@@ -15,3 +15,7 @@
   * Server list on left 
   * Other chats sidebar
   * Most space taken by message log / chat box 
+
+![Direct Messages](https://imgur.com/pmEI7Vs)
+![Server Page](https://imgur.com/bu4HILY)
+![Session Page ](https://imgur.com/dNOnocN)
