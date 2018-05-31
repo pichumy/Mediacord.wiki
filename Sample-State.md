@@ -1,8 +1,6 @@
+```javascript
 { 
-
-
   entities:{
-
     users: {
         1: {
           id: 1, 
@@ -14,8 +12,6 @@
           ...
         }
     }
-
-
   servers: {
     1: {
       id: 1, 
@@ -26,16 +22,12 @@
       }
     }
   }
-
-
   groups: {
     1: {
       id: 1
       name: 'General'
     }
   }
-
-
   channels : {
     1: {
       id: 1
@@ -43,11 +35,8 @@
       log: [{message}, {message2}, {message3}]
     }
   }
-
-
   ui: {
     loading: false 
   }
-
- 
 }
+```
