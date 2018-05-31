@@ -13,6 +13,7 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | name        | string    | not null, indexed     |
+| avatar_url  | string    | optional, indexed     |
 
 # User-Server Connection
 
