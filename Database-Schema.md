@@ -14,6 +14,14 @@
 | id          | integer   | not null, primary key |
 | name        | string    | not null, indexed     |
 
+# User-Server Connection
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| server_id   | integer   | not null, foreign key |
+| user_id     | integer   | not null, foreign key | 
+
 # Groups 
 
 | column name | data type | details                |
