@@ -1,5 +1,6 @@
 { 
 
+
   entities:{
 
     users: {
@@ -14,6 +15,7 @@
         }
     }
 
+
   servers: {
     1: {
       id: 1, 
@@ -25,12 +27,14 @@
     }
   }
 
+
   groups: {
     1: {
       id: 1
       name: 'General'
     }
   }
+
 
   channels : {
     1: {
@@ -40,8 +44,10 @@
     }
   }
 
+
   ui: {
     loading: false 
   }
+
  
 }
