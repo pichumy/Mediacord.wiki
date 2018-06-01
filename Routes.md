@@ -12,6 +12,7 @@
 
 ## User 
 * PATCH /api/user/id -> used for editing user information, mostly avatar 
+* POST /api/users -> used for creating new user 
 ## Server 
 * GET /api/server/id -> Show server information (channels, userlists ect.)
 * PATCH /api/server/id -> Edit server information  
