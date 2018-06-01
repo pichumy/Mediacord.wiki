@@ -15,6 +15,7 @@
 * POST /api/users -> used for creating new user 
 ## Server 
 * GET /api/server/id -> Show server information (channels, userlists ect.)
+* POST /api/servers -> make new server 
 * PATCH /api/server/id -> Edit server information  
 ## Channel
 * POST /api/server/server_id/channel -> makes a new channel 
