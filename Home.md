@@ -1,8 +1,6 @@
 Welcome to the Mediacord wiki!
 
-# Mediacord Proposal 
-
-+ [Mediacord Proposal]() 
+[Mediacord Live](https://mediacord.herokuapp.com/) 
 
 + [MVP List](https://github.com/pichumy/Mediacord/wiki/MVP-List)
 
