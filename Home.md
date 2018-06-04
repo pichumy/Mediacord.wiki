@@ -11,6 +11,4 @@ Welcome to the Mediacord wiki!
 
 + [Sample State](https://github.com/pichumy/Mediacord/wiki/Sample-State)
 
-+ [Component Hierarchy](https://github.com/pichumy/Mediacord/wiki/Component-Hierarchy-with-Wireframes)
-
-+ [Wireframes](https://github.com/pichumy/Mediacord/wiki/Component-Hierarchy-with-Wireframes)
++ [Component Hierarchy with Wireframes](https://github.com/pichumy/Mediacord/wiki/Component-Hierarchy-with-Wireframes)
