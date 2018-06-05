@@ -1,21 +1,25 @@
-* App
+# New User
 
-  * Login Page/Signup page 
-  * Session Form / Cool looking background 
-  * Logo 
+* ```Signup Form```
 
-* Server page 
-  * Server list on left 
-  * Users logged in on right 
-  * Channel sidebar
-  * Message log in center
-  * Chat box to type into 
+# New Session
 
-* Direct Message page 
-  * Server list on left 
-  * Other chats sidebar
-  * Most space taken by message log / chat box 
+* ```Session Form```
 
-![Direct Messages](https://s33.postimg.cc/lxizgynbj/Direct_Messages.jpg)
-![Server Page](https://s33.postimg.cc/v5b7xo9tb/Server_Page.jpg)
-![Session Page ](https://s33.postimg.cc/orm4ufcn3/Session_Page.jpg)
+# Server 
+
+* Home button (to direct messages)
+* Server List 
+** Server Buttons
+* Send message button
+* Settings
+* Current_User 
+* Channel List 
+* User List (Users on this server) 
+
+# Home (Direct Message Area) 
+* Server List 
+* Direct Message List (List of direct message servers already opened, in order of most recent)
+* Send Message button
+* Settings
+* Current_User
