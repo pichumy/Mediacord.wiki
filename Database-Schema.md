@@ -1,19 +1,21 @@
-# Users
-| column name     | data type | details                   |
-|-----------------|-----------|---------------------------|
-| id              | integer   | not null, primary key     |
-| username        | string    | not null, indexed, unique |
-| password_digest | string    | not null                  |
-| session_token   | string    | not null, indexed, unique |
-| avatar_url      | string    | optional, indexed         |
-| offline         | boolean   | not null                  | 
-# Servers 
+```Users```
 
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| name        | string    | not null, indexed     |
-| avatar_url  | string    | optional, indexed     |
+| column name           | data type | details                   |
+|-----------------------|-----------|---------------------------|
+| ```id```              | integer   | not null, primary key     |
+| ```username```        | string    | not null, indexed, unique |
+| ```password_digest``` | string    | not null                  |
+| ```session_token```   | string    | not null, indexed, unique |
+| ```avatar_url```      | string    | optional, indexed         |
+| ```offline```         | boolean   | not null                  | 
+
+```Servers``` 
+
+| column name       | data type | details               |
+|-------------------|-----------|-----------------------|
+| ```id```          | integer   | not null, primary key |
+| ```name```        | string    | not null, indexed     |
+| ```avatar_url```  | string    | optional, indexed     |
 
 # User-Server Connection
 
