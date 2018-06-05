@@ -18,7 +18,7 @@
 | ```avatar_url```  | string    | optional, indexed     |
 | ```private```     | boolean   | optional              |
 
-Private is for personal conversations 
+* Private is for personal conversations 
 
 ```Server Membership```
 
@@ -28,7 +28,8 @@ Private is for personal conversations
 | ```server_id```   | integer   | not null, foreign key |
 | ```user_id```     | integer   | not null, foreign key | 
 
-A server has many users, a user belongs to many servers 
+* A server has many users 
+* A user belongs to many servers 
 
 ``` Channels ```
 
@@ -38,7 +39,7 @@ A server has many users, a user belongs to many servers
 | ```name```        | string    | not null, indexed      |
 | ```server_id```   | integer   | not null, foreign key  |
 
-Servers have many channels. 
+* Servers have many channels. 
 
 ```Log```
 
@@ -47,7 +48,9 @@ Servers have many channels.
 | ```id```          | integer   | not null, primary key |
 | ```channel_id```  | string    | not null              |
 
-Channel has one log, log belongs to one server. Log has many messages. 
+* Channel has one log
+* Log belongs to one server
+* Log has many messages. 
 
 ```Messages``` 
 
@@ -58,6 +61,7 @@ Channel has one log, log belongs to one server. Log has many messages.
 | ```log_id```      | integer   | not null, foreign key  |
 | ```user_id```     | integer   | not null, foreign key  |
 
-If the user_id of the last message is the same as the user_id of the next message, combine them into one message block. Messages belong to one log. 
+* If the user_id of the last message is the same as the user_id of the next message, combine them into one message block. 
+* Messages belong to one log. 
 
 
