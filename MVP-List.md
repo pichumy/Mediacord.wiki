@@ -12,7 +12,7 @@ Mediacord, a discord clone, allows users to chat live with each other about thei
  * Smooth bug-free navigation
  * Seeded
 ### 4. Channels (2 days)
- * Channels should be part of groups, and should have an array of chat messages which a user can choose to scroll up and read more of. 
+ * Channels should have an array of chat messages which a user can choose to scroll up and read more of. 
  * Adequate Styling 
  * Smooth bug-free navigation
  * Seeded
