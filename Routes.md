@@ -1,8 +1,9 @@
 # Frontend Routes 
 
-* ```/login```
-* ```/signup```
+* ```/#login```
+* ```/#signup```
 * ```/server/serverId/channelId```
+* ```/#home/```
 (Actual discord only has channels...) 
 (Direct messages will be special servers) 
 
