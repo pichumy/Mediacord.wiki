@@ -1,4 +1,5 @@
 ```javascript
+```javascript
 { 
   entities:{
     users: {
@@ -12,31 +13,29 @@
           ...
         }
     }
-  servers: {
-    1: {
-      id: 1, 
-      name: Mordor, 
-      avatar_url: 'evil/landscape.jpg'
-      user_list: {
-        user_ids... 
+    servers: {
+      1: {
+        id: 1, 
+        name: Mordor, 
+        avatar_url: 'evil/landscape.jpg'
+        user_list: {
+          user_ids... 
+          }
       }
     }
-  }
-  groups: {
-    1: {
-      id: 1
-      name: 'General'
+    channels : {
+      1: {
+        id: 1
+        name: 'wizards',
+        log: [{message}, {message2}, {message3}]
+      }
     }
-  }
-  channels : {
-    1: {
-      id: 1
-      name: 'wizards',
-      log: [{message}, {message2}, {message3}]
-    }
-  }
   ui: {
     loading: false 
   }
+  session: {
+    id: 1 
+  }
 }
+```
 ```
