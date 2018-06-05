@@ -21,6 +21,7 @@ Same model as Session Form
   * ```Settings```
   * ```Current User```
   * ```Message Log```
+![Home](https://s33.postimg.cc/mdmtydu5r/Home.jpg)
 * ``` Server ``` ( General Servers )
   * ```Server Nav ```
   * ```Message Log```
