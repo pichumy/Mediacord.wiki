@@ -26,7 +26,13 @@
       1: {
         id: 1
         name: 'wizards',
-        log: [{message}, {message2}, {message3}]
+      }
+    }
+    messages : {
+      1: {
+        id: 1, 
+        text: "blah blah blah"
+        user_id: 1
       }
     }
   ui: {
