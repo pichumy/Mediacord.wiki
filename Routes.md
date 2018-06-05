@@ -27,5 +27,4 @@ Private messages will be handled through making a private server.
 
 # HTML?
 
-What do I put here
-
+* ```GET StaticPagesController#root```
