@@ -10,7 +10,7 @@
 
 * Home button (to direct messages)
 * Server List 
-** Server Buttons
+* * Server Buttons
 * Send message button
 * Settings
 * Current_User 
