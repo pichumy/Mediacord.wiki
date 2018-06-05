@@ -7,6 +7,7 @@ Same model as Session Form
 # New Session
 
 * ```Session Form```
+
 ![](https://s33.postimg.cc/44bgq37fj/Login.jpg)
 # Server 
 
