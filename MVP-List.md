@@ -22,7 +22,7 @@ Mediacord, a discord clone, allows users to chat live with each other about thei
  * Smooth bug-free navigation
  * Seeded
 ### 6. Team/Multi-person DMs (1 day) 
- * Users should be able to make their own groups (without creating a new server) that allows them to send messages to everyone in that group. 
+ * Users should be able to make their own groups that allows them to send messages to everyone in that group. 
  * Adequate Styling 
  * Smooth bug-free navigation
  * Seeded
