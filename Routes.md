@@ -14,6 +14,7 @@
 # Back End 
 
 ## Users 
+* ```GET /api/user/:id``` -> used for acquiring user information
 * ```PATCH /api/user/:id``` -> used for editing user information, mostly avatar 
 * ```POST /api/users``` -> used for creating new user 
 ## Server
