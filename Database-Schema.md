@@ -54,7 +54,7 @@ This user_id is for private conversations!
 | column name | data type | details                |
 |-------------|-----------|------------------------|
 | id          | integer   | not null, primary key  |
-| text        | string    | not null               |
+| text        | text      | not null               |
 | log_id      | integer   | not null, foreign key  |
 | user_id     | integer   | not null, foreign key  |
 
