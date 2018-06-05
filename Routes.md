@@ -1,25 +1,30 @@
 # Frontend Routes 
 
-* /login
-* /signup
-* /server 
-* /server/server_id/channel 
+* ```/login```
+* ```/signup```
+* ```/server/serverId/channelId```
 (Actual discord only has channels...) 
-* /server/new
-* /server/server_id/channel/new
+(Direct messages will be special servers) 
 
-# API Endpoints
+# Back End 
 
-## User 
-* PATCH /api/user/id -> used for editing user information, mostly avatar 
-* POST /api/users -> used for creating new user 
-## Server 
-* GET /api/server/id -> Show server information (channels, userlists ect.)
-* POST /api/servers -> make new server 
-* PATCH /api/server/id -> Edit server information  
+## Users 
+* ```PATCH /api/user/:id``` -> used for editing user information, mostly avatar 
+* ```POST /api/users``` -> used for creating new user 
+## Server
+* ```GET /api/servers``` -> show servers that a user is participating in 
+* ```GET /api/server/:id``` -> Show server information (channels, userlists ect.)
+* ```POST /api/servers``` -> make new server 
+* ```PATCH /api/server/:id``` -> Edit server information  
+* ```DELETE /api/servers/:id``` -> delete server 
 ## Channel
-* POST /api/server/server_id/channel -> makes a new channel 
-* POST /api/server/server_id/channel/channel_id -> Posts a new message to a channel 
-* DELETE /api/server/server_id/channel/channel_id
+* ```POST /api/server/serverId/channel``` -> makes a new channel 
+* ```DELETE /api/channel/:id``` -> deletes channel
+* ```PATCH /api/channel/:id``` -> updates channel information
 
-Not sure exactly how to implement private messages yet. 
+Private messages will be handled through making a private server. 
+
+# HTML?
+
+What do I put here
+
