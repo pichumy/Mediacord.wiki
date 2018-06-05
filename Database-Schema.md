@@ -23,6 +23,8 @@
 | server_id   | integer   | not null, foreign key |
 | user_id     | integer   | not null, foreign key | 
 
+A server has many users, a user belongs to many servers 
+
 # Groups 
 
 | column name | data type | details                |
@@ -30,6 +32,8 @@
 | id          | integer   | not null, primary key  |
 | name        | string    | not null, indexed      |
 | server_id   | integer   | not null, foreign key  |
+
+A server has many groups 
 
 # Channels 
 
