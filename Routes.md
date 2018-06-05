@@ -1,3 +1,7 @@
+# HTML
+
+* ```GET /StaticPagesController#root```
+
 # Frontend Routes 
 
 * ```/#login```
@@ -25,6 +29,4 @@
 
 Private messages will be handled through making a private server. 
 
-# HTML?
 
-* ```GET StaticPagesController#root```
