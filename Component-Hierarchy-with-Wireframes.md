@@ -2,6 +2,8 @@
 
 * ```Signup Form```
 
+Same model as Session Form
+
 # New Session
 
 * ```Session Form```
