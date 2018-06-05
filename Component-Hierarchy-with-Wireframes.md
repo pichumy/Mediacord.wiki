@@ -29,3 +29,4 @@ Same model as Session Form
   * ```Channel List```
   * ```Settings```
   * ```Current User```
+![Server](https://s33.postimg.cc/b541wiqun/Server.jpg)
