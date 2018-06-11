@@ -41,16 +41,6 @@
 
 * Servers have many channels. 
 
-```Log```
-
-| column name       | data type | details               |
-|-------------------|-----------|-----------------------|
-| ```id```          | integer   | not null, primary key |
-| ```channel_id```  | string    | not null              |
-
-* Channel has one log
-* Log belongs to one server
-* Log has many messages. 
 
 ```Messages``` 
 
@@ -58,10 +48,10 @@
 |-------------------|-----------|------------------------|
 | ```id```          | integer   | not null, primary key  |
 | ```text```        | text      | not null               |
-| ```log_id```      | integer   | not null, foreign key  |
+| ```channel_id```  | integer   | not null, foreign key  |
 | ```user_id```     | integer   | not null, foreign key  |
 
 * If the user_id of the last message is the same as the user_id of the next message, combine them into one message block. 
-* Messages belong to one log. 
+* Messages belong to one channel. 
 
 
